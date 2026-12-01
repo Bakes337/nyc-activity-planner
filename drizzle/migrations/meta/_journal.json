@@ -8,6 +8,13 @@
       "when": 1796101727366,
       "tag": "0000_restrict_user_profile_to_owner_email",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796101815098,
+      "tag": "0001_restrict_all_tables_to_owner_email",
+      "breakpoints": true
     }
   ]
 }
